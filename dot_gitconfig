@@ -30,6 +30,8 @@
 	side-by-side = true
 [merge]
 	conflictStyle = zdiff3
+[push]
+	default = upstream
 [filter "lfs"]
 	required = true
 	clean = git-lfs clean -- %f

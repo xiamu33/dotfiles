@@ -9,6 +9,7 @@ abbr -a gaa "git add --all"
 abbr -a gau "git add --update"
 
 abbr -a gb "git branch"
+abbr -a gbv "git branch -vv"
 abbr -a gbr "git branch -r"
 abbr -a gba "git branch -a"
 abbr -a gbd "git branch -d"
