@@ -27,19 +27,6 @@ if status is-interactive
         set -gx DELTA_PAGER less -R
     end
 
-    # proxy
-    set -gx HOST_IP 127.0.0.1
-    function proxy
-        set -gx ALL_PROXY socks5://$HOST_IP:10808
-        set -gx http_proxy http://$HOST_IP:10809
-        set -gx https_proxy $http_proxy
-    end
-    function unproxy
-        set -e ALL_PROXY
-        set -e http_proxy
-        set -e https_proxy
-    end
-
     # alias/abbr
     safe_alias sourcerc source $HOME/.config/fish/config.fish
     safe_alias eza "eza --icons --color-scale=age --git"
@@ -56,6 +43,7 @@ if status is-interactive
     abbr rsup rustup
     abbr czi chezmoi
     abbr czia chezmoi edit --apply
+    abbr czid chezmoi diff
     abbr lzg lazygit
     abbr zlj zellij
 

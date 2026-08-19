@@ -7,6 +7,7 @@
 .config/fish/conf.d/*
 
 # keep hand-written files under version control
+!.config/fish/functions/proxy.fish
 !.config/fish/functions/safe_alias.fish
 !.config/fish/conf.d/20-homebrew.fish
 !.config/fish/conf.d/90-aliases-loader.fish
