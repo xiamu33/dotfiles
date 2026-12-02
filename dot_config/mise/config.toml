@@ -1,5 +1,4 @@
 [tools]
-aube = "latest"
 bun = "latest"
 go = "latest"
 node = "latest"
@@ -9,8 +8,11 @@ node = "latest"
 "npm:nrm" = "latest"
 "npm:opencode-ai" = "latest"
 "npm:typescript" = "latest"
-nub = { version = "latest", allow_builds = ["@nubjs/nub"] }
+nub = "latest"
 pnpm = "latest"
+
+[tool_alias]
+pnpm = "npm:pnpm"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
@@ -18,5 +20,3 @@ idiomatic_version_file_enable_tools = ["node"]
 [settings.node]
 mirror_url = "https://npmmirror.com/mirrors/node/"
 
-[settings.npm]
-package_manager = "pnpm"
